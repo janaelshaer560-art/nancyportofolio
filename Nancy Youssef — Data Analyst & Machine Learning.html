@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nancy Youssef — Data Analyst & Machine Learning</title>
+<style>
+:root{--bg:#f5efe6;--bg2:#ece3d3;--card:#fbf8f2;--ink:#3b2f25;--mute:#7a6a5a;--acc:#a67c52;--acc2:#8a6340;--line:#ddd0bb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241d17;--bg2:#2d251d;--card:#332a21;--ink:#f1e8da;--mute:#b9a98f;--acc:#c9a276;--acc2:#dcb88c;--line:#46392c}}
+:root[data-theme="dark"]{--bg:#241d17;--bg2:#2d251d;--card:#332a21;--ink:#f1e8da;--mute:#b9a98f;--acc:#c9a276;--acc2:#dcb88c;--line:#46392c}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;line-height:1.2}
+.sans,nav,.tag,.btn,.eyebrow{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:22px}
+.logo{font-weight:700;font-size:18px;margin-right:auto;color:var(--acc2)}
+nav .links{display:flex;gap:18px;font-size:14px;color:var(--mute);overflow-x:auto;white-space:nowrap}
+nav .links a:hover{color:var(--acc2)}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;background:var(--acc);color:#fff;font-size:14px;font-weight:600;border:1px solid var(--acc)}
+.btn.o{background:transparent;color:var(--acc2)}
+section{max-width:1100px;margin:auto;padding:80px 20px}
+.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--acc);font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+.hero{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;padding-top:60px}
+.hero h1{font-size:clamp(36px,6vw,60px)}
+.hero p{color:var(--mute);font-size:18px;max-width:520px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.tag{font-size:12px;padding:5px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--acc2)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--bg2);border:2px dashed var(--line);color:var(--mute);font:13px system-ui,sans-serif;padding:16px;border-radius:18px}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.alt{background:var(--bg2)}
+.alt .card{background:var(--card)}
+.sk h3{font-size:14px;font-family:system-ui,sans-serif;letter-spacing:.1em;color:var(--acc);margin-bottom:12px;text-transform:uppercase}
+.sk .tag{display:inline-block;margin:0 6px 8px 0}
+.job{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.job .d{font:13px system-ui,sans-serif;color:var(--acc2);font-weight:600}
+.job .d small{display:block;color:var(--mute);font-weight:400;margin-top:4px}
+.job h3{font-size:21px}.job .co{color:var(--mute);margin:2px 0 10px}
+.job ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.job a.cert{font:13px system-ui,sans-serif;color:var(--acc2);text-decoration:underline}
+.num{font-size:44px;font-weight:700;color:var(--acc2)}
+.proj .ph{aspect-ratio:16/10;margin-bottom:16px;border-radius:12px}
+.proj .tag{margin-bottom:10px;display:inline-block}
+.star{border-color:var(--acc)}
+.big{text-align:center}
+.big a.mail{display:block;font-size:clamp(20px,3.5vw,30px);color:var(--acc2);margin:20px 0 8px;word-break:break-all}
+footer{text-align:center;color:var(--mute);font:13px system-ui,sans-serif;padding:30px 20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.job{grid-template-columns:1fr}.hero .portrait{max-width:300px}nav .links{display:none}}
+</style>
+</head>
+<body id="top">
+<header><nav>
+<a class="logo" href="#top">Nancy Youssef</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Let’s talk</a>
+</nav></header>
+
+<section class="hero">
+<div>
+<div class="eyebrow">PORTFOLIO</div>
+<h1>Hi, I’m Nancy Youssef</h1>
+<p style="margin:14px 0 0;color:var(--ink);font-size:21px">Data Analyst & Machine Learning Enthusiast</p>
+<p style="margin-top:10px">I turn raw data into clear insights, predictive models and interactive dashboards that support smarter, data-driven decisions.</p>
+<div class="chips"><span class="tag">Python & SQL</span><span class="tag">Machine Learning</span><span class="tag">Power BI</span></div>
+<a class="btn" href="#contact">Start a conversation</a> <a class="btn o" href="#projects">See my work</a>
+</div>
+
+</section>
+
+<section id="about" class="alt" style="max-width:none"><div style="max-width:1060px;margin:auto">
+<div class="eyebrow">ABOUT ME</div><h2>Who I am</h2>
+<p style="max-width:760px;color:var(--mute);margin:0 0 28px">Data Scientist with practical experience in data analysis, statistical modeling, and machine learning through industry internships and end-to-end analytics projects. Skilled in extracting actionable insights, developing predictive models, and designing interactive dashboards using Python, SQL, Scikit-learn, and Power BI. Experienced in applying analytical methodologies and experimentation techniques to solve real-world business challenges and support data-driven decision-making.</p>
+<div class="grid">
+<div class="card"><h3>Data Analyst</h3><p>Exploring, cleaning and visualizing data to answer real business questions.</p></div>
+<div class="card"><h3>ML Practitioner</h3><p>Building and evaluating predictive models with Scikit-learn.</p></div>
+<div class="card"><h3>Big Data Learner</h3><p>Hands-on with the Hadoop ecosystem, Spark and Kafka pipelines.</p></div>
+</div></div></section>
+
+<section id="skills">
+<div class="eyebrow">CAPABILITIES</div><h2>Skills & technologies</h2>
+<div class="grid sk">
+<div class="card"><h3>Programming & Analysis</h3><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">EDA</span></div>
+<div class="card"><h3>Machine Learning</h3><span class="tag">Scikit-learn</span><span class="tag">Feature Engineering</span><span class="tag">Model Evaluation</span><span class="tag">Predictive Modeling</span></div>
+<div class="card"><h3>Statistics</h3><span class="tag">Statistical Analysis</span><span class="tag">Hypothesis Testing</span><span class="tag">A/B Testing</span></div>
+<div class="card"><h3>Visualization</h3><span class="tag">Power BI</span><span class="tag">Matplotlib</span></div>
+<div class="card"><h3>Big Data</h3><span class="tag">Apache Spark</span><span class="tag">Hadoop</span><span class="tag">Kafka</span></div>
+<div class="card"><h3>Databases</h3><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Cassandra</span></div>
+</div></section>
+
+<section id="education" class="alt" style="max-width:none"><div style="max-width:1060px;margin:auto">
+<div class="eyebrow">ACADEMIC BACKGROUND</div><h2>Education</h2>
+<div class="card"><div class="eyebrow" style="margin:0 0 6px">UNIVERSITY · GRADUATED 2026</div><h3 style="font-size:24px">Alexandria University</h3><p>Bachelor of Computing and Data Science</p></div>
+<div class="card" style="margin-top:18px"><div class="eyebrow" style="margin:0 0 6px">SCHOOL</div><h3 style="font-size:24px">El Ekbal Language School</h3></div>
+</div></section>
+
+<section id="experience">
+<div class="eyebrow">CAREER</div><h2>Professional experience</h2>
+<div class="job"><div class="d">Nov 2024 – May 2025<small>Hybrid · Alexandria, Egypt</small></div><div><h3>Data Science Intern</h3><div class="co">Digital Egypt Pioneers Initiative (DEPI) · <a class="cert" href="#">view certificate</a></div><ul><li>Applied machine learning and statistical analysis techniques to solve real-world data science problems.</li><li>Performed data preprocessing, feature engineering, and exploratory data analysis using Python and SQL.</li><li>Designed interactive dashboards and reports using Power BI to communicate analytical insights.</li><li>Collaborated on practical projects following industry-standard data science workflows.</li></ul></div></div>
+<div class="job"><div class="d">Nov 2024 – Jan 2025<small>On-site · Alexandria, Egypt</small></div><div><h3>Machine Learning Intern</h3><div class="co">National Telecommunication Institute (NTI) · <a class="cert" href="#">view certificate</a></div><ul><li>Applied supervised and unsupervised machine learning algorithms to real-world datasets.</li><li>Conducted exploratory data analysis, data preprocessing, and feature engineering.</li><li>Built predictive models using Scikit-learn and evaluated their performance.</li><li>Worked on data analysis tasks to extract actionable insights from structured datasets.</li></ul></div></div>
+<div class="job"><div class="d">Jul 2024 – Sep 2024<small>Hybrid · Cairo, Egypt</small></div><div><h3>Big Data Trainee</h3><div class="co">Samsung Innovation Campus · <a class="cert" href="#">view certificate</a></div><ul><li>Built scalable data processing pipelines using the Hadoop ecosystem.</li><li>Worked with Apache Hadoop, Spark, Hive, Kafka, Sqoop, Flume, and HDFS for distributed data storage and processing.</li><li>Performed large-scale ETL operations and data ingestion from multiple data sources.</li><li>Collaborated on real-world projects involving big data analytics and distributed computing concepts.</li></ul></div></div>
+<div class="job"><div class="d">July 2024<small>On-site · Alexandria, Egypt</small></div><div><h3>IT Help Desk Intern</h3><div class="co">The United Bank of Egypt</div><ul><li>Learned technical support and troubleshooting for hardware, software, and operating system issues.</li><li>Achieved 3rd Place Winner – Banking Innovation Ideas Competition. <a class="cert" href="#">view certificate</a></li></ul></div></div>
+<div class="job"><div class="d">Volunteer</div><div><h3>SDSP Volunteer</h3><div class="co">Bibliotheca Alexandrina · <a class="cert" href="#">view certificate</a></div><ul><li>Organized the Sketch Your Future event to support youth career development.</li><li>Coordinated educational workshops focused on technical and professional skills.</li><li>Collaborated with multidisciplinary teams to deliver community development initiatives.</li></ul></div></div>
+<div class="job"><div class="d">Volunteer</div><div><h3>Mobile Development Team Member</h3><div class="co">HackerRank Student Activity · <a class="cert" href="#">view certificate</a></div><ul><li>Contributed to mobile application development projects within the technical team.</li></ul></div></div>
+</section>
+
+<section id="services" class="alt" style="max-width:none"><div style="max-width:1060px;margin:auto">
+<div class="eyebrow">WHAT I OFFER</div><h2>Services</h2>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Business Dashboards</h3><p>Interactive Power BI dashboards with clear KPIs for sales, operations and more.</p></div>
+<div class="card"><div class="num">02</div><h3>Data Analysis & Insights</h3><p>SQL and Python analysis that answers your business questions with evidence.</p></div>
+<div class="card"><div class="num">03</div><h3>Predictive Modeling</h3><p>Churn, retention and forecasting models built and evaluated with Scikit-learn.</p></div>
+<div class="card"><div class="num">04</div><h3>A/B Test Analysis</h3><p>Statistically sound experiment analysis with a clear launch recommendation.</p></div>
+</div></div></section>
+
+<section id="projects">
+<div class="eyebrow">PORTFOLIO</div><h2>Featured projects</h2>
+<div class="grid proj" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="card star"><span class="tag">STANDOUT PROJECT · PYTHON · SQL · STATISTICS · POWER BI</span><h3>A/B Testing & Product Experimentation</h3><p>Did the new website design improve conversion? Experiment analysis, conversion metrics, confidence intervals or Bayesian results, segment analysis, and a final launch recommendation (AnalyTest / ABFlow).</p><p style="margin-top:12px"><a class="cert sans" style="font-family:system-ui;color:var(--acc2);text-decoration:underline" href="#">View project</a></p></div>
+<div class="card"><span class="tag">SQL · POWER BI · EXCEL</span><h3>Retail Sales & Profitability Analysis</h3><p>A business dashboard showing top products by revenue and profit, high-sales/low-profit categories, underperforming regions, and whether discounts help sales or hurt profit. Includes SQL queries, KPI definitions and recommendations.</p><p style="margin-top:12px"><a style="font-family:system-ui;color:var(--acc2);text-decoration:underline" href="#">View project</a></p></div>
+<div class="card"><span class="tag">SQL · PYTHON · POWER BI</span><h3>E-commerce Customer Retention & Cohort Analysis</h3><p>Repeat purchase rate, time to return, cohort retention heatmap and customer segmentation to identify inactive customers and improve retention.</p><p style="margin-top:12px"><a style="font-family:system-ui;color:var(--acc2);text-decoration:underline" href="#">View project</a></p></div>
+<div class="card"><span class="tag">SQL · POWER BI · EXCEL</span><h3>Supply Chain & Inventory Performance Dashboard</h3><p>Stockout frequency, supplier delivery times, inventory turnover and warehouse order delays, brought together in one operations dashboard.</p><p style="margin-top:12px"><a style="font-family:system-ui;color:var(--acc2);text-decoration:underline" href="#">View project</a></p></div>
+<div class="card"><span class="tag">PYTHON · SQL · POWER BI · ML</span><h3>Customer Churn Analysis</h3><p>Exploratory analysis, churn risk model, feature importance and a dashboard highlighting revenue at risk, with a proposed retention strategy.</p><p style="margin-top:12px"><a style="font-family:system-ui;color:var(--acc2);text-decoration:underline" href="#">View project</a></p></div>
+</div></section>
+
+<section id="achievements" class="alt" style="max-width:none"><div style="max-width:1060px;margin:auto">
+<div class="eyebrow">RECOGNITION</div><h2>Achievements & milestones</h2>
+<div class="grid">
+<div class="card"><div class="num">3rd</div><h3>Place winner</h3><p>Banking Innovation Ideas Competition, The United Bank of Egypt.</p></div>
+<div class="card"><div class="num">4</div><h3>Internships & trainings</h3><p>Data Science, Machine Learning, Big Data and IT Help Desk.</p></div>
+<div class="card"><div class="num">5</div><h3>Portfolio projects</h3><p>Dashboards, retention, supply chain, churn and experimentation.</p></div>
+<div class="card"><div class="num">2026</div><h3>Graduate</h3><p>Bachelor of Computing and Data Science, Alexandria University.</p></div>
+</div></div></section>
+
+<section id="contact" class="big">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>Let’s turn your data into decisions.</h2>
+<a class="mail" href="mailto:nancyyoussef200@gmail.com">nancyyoussef200@gmail.com</a>
+<p style="margin:0 0 22px"><a href="tel:+201022786704">+20 102 278 6704</a></p>
+<a class="btn" href="https://www.linkedin.com/in/nancy-youssef-16649124a">LinkedIn</a> <a class="btn o" href="https://github.com/nancyyousssef200">GitHub</a>
+</section>
+<footer>Nancy Youssef · Alexandria University · Computing and Data Science</footer>
+</body>
+</html>
